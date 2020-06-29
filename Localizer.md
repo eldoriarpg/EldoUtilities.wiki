@@ -70,6 +70,14 @@ Replacement.create("PLACEHOLDER", "replacement").ignoreKeyCase();
 
 Of course you can chain a formatting there as well.
 
+## Change locale
+If you want to change the locale after creation you can call the setLocale() method.
+This can be useful if you want to change the language after a reload.
+
+```java
+localizer.setLocale("de_DE");
+```
+
 # Background Process
 The Localizer does not only read a property file. It does a lot more.
 
