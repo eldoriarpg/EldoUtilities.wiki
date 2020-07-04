@@ -70,6 +70,13 @@ Replacement.create("PLACEHOLDER", "replacement").ignoreKeyCase();
 
 Of course you can chain a formatting there as well.
 
+So in the end it would look like this:
+```java
+String message = localizer.getMessage("my.key",
+    Replacement.create("PLACEHOLDER", "replacement").addFormatting(new char[] {'6', 'l'}, '2'),
+    ...);
+```
+
 ## Change locale
 If you want to change the locale after creation you can call the setLocale() method.
 This can be useful if you want to change the language after a reload.
