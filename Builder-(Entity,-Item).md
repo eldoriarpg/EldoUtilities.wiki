@@ -8,7 +8,7 @@ The EntityBuilder allows you to spawn and customize an living entity.
 ## ItemStackBuilder
 The ItemStackBuilder allows you to create a item stack and customize it.
 
-When editing the meta you may want to use the `ItemStackBuilder#withMetaValue(Consumer<@NotNull ItemMeta>).\
+When editing the meta you may want to use the `ItemStackBuilder#withMetaValue(Consumer<@NotNull ItemMeta>)`.\
 This allows you to modify the meta, which will be applied afterwards on the item stack again. This avoids creating a new meta object everytime you change a meta value.\
 However all meta setters are also available in the builder.
 
