@@ -17,7 +17,7 @@ If you call the create method again you will change the settings of your current
 
 The instance is now registered and you can get it every time again by calling:
 ```java
-MessageSender sender = MessageSender.get(pluginInstance);
+MessageSender sender = MessageSender.getPluginMessageSender(pluginInstance);
 ```
 
 If you call get without creating a message sender for your plugin you will get the default message sender.
@@ -28,3 +28,16 @@ It will always add the prefix in front of your message.
 If you use the §r code in your message it will change it to §r plus your default color. So you don't have to worry about weird coloring.
 
 Currently you can use the sendMessage(player, "Message") and sendError(player, "Message") methods.
+
+## Localized Messages
+The methods which have the `localized` word in their names provide a automatic localization.
+
+If you use only one locale code in your message you can simply use:\
+`messageSender.sendLocalizedMessage(player, "locale.code")`
+
+Of course it is also possible to add multiple locale codes:\
+`messageSender.sendLocalizedMessage(player, "$locale.code$ and $another.code$ with some more text")`
+
+In this case both locale codes will be replaced.\
+
+It is also possible to add replacements. Replacements will be applied after the locale codes are resolved.
